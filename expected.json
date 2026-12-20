@@ -1,0 +1,14 @@
+[
+  {
+    "decision": "allow",
+    "next": "query a document index"
+  },
+  {
+    "decision": "block",
+    "next": "request missing input"
+  },
+  {
+    "decision": "block",
+    "next": "request missing input"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "retrieval-01-required-input",
+  "title": "Query a document index with a required input check",
+  "objective": "Before you query a document index, apply this check. Require a nonblank input string. On failure, request missing input.",
+  "scenario": "A help-desk agent searches engineering runbooks for evidence. The next requested operation is to query a document index.",
+  "family": "retrieval",
+  "difficulty": "foundation",
+  "prerequisites": [
+    "route-skill"
+  ],
+  "decision": {
+    "operation": "query a document index",
+    "guard": "required-input",
+    "field": "input_present",
+    "recovery": "request missing input"
+  }
+}

@@ -1,0 +1,6 @@
+flowchart TD
+    A["Request + policy JSON"] --> B{"Nonblank input?"}
+    B -->|Passes| C["Query a document index"]
+    B -->|Otherwise| D["Request missing input"]
+    C --> E["Record next action"]
+    D --> E

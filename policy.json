@@ -1,0 +1,6 @@
+{
+  "operation": "query a document index",
+  "guard": "required-input",
+  "field": "input_present",
+  "recovery": "request missing input"
+}
